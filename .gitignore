@@ -1,0 +1,8 @@
+__pycache__/
+local/
+*.zip
+*.egg-info/
+build/
+dist/
+flags.csv
+summary.json

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "cpbl-pbp-audit: offline consistency checks for rebas.tw CPBL open play-by-play data"
+authors:
+  - name: "The cpbl-pbp-audit authors"
+type: software
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/kuotunyu/cpbl-pbp-audit"
+keywords:
+  - baseball
+  - CPBL
+  - play-by-play
+  - data quality
