@@ -1,5 +1,7 @@
 # cpbl-pbp-audit
 
+[![tests](https://github.com/kuotunyu/cpbl-pbp-audit/actions/workflows/tests.yml/badge.svg)](https://github.com/kuotunyu/cpbl-pbp-audit/actions/workflows/tests.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25436986.svg)](https://doi.org/10.5281/zenodo.25436986)
+
 在自己的電腦上，檢查 [rebas.tw 中華職棒開放資料](https://github.com/rebas-tw/rebas.tw-open-data)的逐球、打席、成績表與比分是否前後一致。
 不連網、不需要任何套件，也**不附任何資料**：請自行下載開放資料的壓縮檔。
 
@@ -80,7 +82,7 @@ open data).
 
 ## 引用
 
-`CITATION.cff` 提供引用資訊。
+若這個工具對你的工作有幫助，請引用 Zenodo 上的封存版本：[doi.org/10.5281/zenodo.25436986](https://doi.org/10.5281/zenodo.25436986)（涵蓋所有版本；每個版本另有自己的 DOI）。`CITATION.cff` 提供相同的資訊。
 
 ## 授權與資料聲明
 

@@ -5,6 +5,8 @@ authors:
   - name: "The cpbl-pbp-audit authors"
 type: software
 version: 0.1.0
+doi: 10.5281/zenodo.25436986
+date-released: 2026-12-20
 license: MIT
 repository-code: "https://github.com/kuotunyu/cpbl-pbp-audit"
 keywords:
